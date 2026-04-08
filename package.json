@@ -1,0 +1,14 @@
+{
+  "name": "target-laptop-monitor",
+  "version": "1.0.0",
+  "description": "Scrapes Target Components laptop stock every 2 minutes",
+  "main": "monitor.js",
+  "scripts": {
+    "start": "node monitor.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.102.1",
+    "basic-ftp": "^5.2.0",
+    "puppeteer-core": "^22.0.0"
+  }
+}
